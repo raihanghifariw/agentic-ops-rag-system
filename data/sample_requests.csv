@@ -1,0 +1,13 @@
+request_id,user_input,expected_intent,expected_action
+REQ001,How do I reset my password?,knowledge_question,search_knowledge_base
+REQ002,When does the company pay invoices?,knowledge_question,search_knowledge_base
+REQ003,The production API is returning 500 errors and users can't log in. This is critical.,ticket_triage,classify_request
+REQ004,"I need a new laptop, my current one is broken.",ticket_triage,classify_request
+REQ005,Please create a task for the backend team to implement rate limiting on the public API.,create_task,create_task_object
+REQ006,Create a task for HR to update the onboarding checklist with the new compliance training.,create_task,create_task_object
+REQ007,What is the meaning of life?,cannot_answer,none
+REQ008,How do I apply for VPN access to work from home?,knowledge_question,search_knowledge_base
+REQ009,"The data pipeline has been failing since 3 AM, causing reports to be delayed for the finance team.",ticket_triage,classify_request
+REQ010,I want to request 5 days of annual leave next week.,knowledge_question,search_knowledge_base
+REQ011,Create a task for the DevOps team to set up the staging environment for the new microservice.,create_task,create_task_object
+REQ012,Can you book me a flight to Bali?,cannot_answer,none
